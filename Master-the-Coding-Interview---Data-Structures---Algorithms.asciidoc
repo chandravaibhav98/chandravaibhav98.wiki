@@ -5,7 +5,9 @@ repo : https://github.com/chandravaibhav98/Master-the-Coding-Interview---Data-St
 
 Data Structures
 * Arrays
-+// Arrays
+
++
+// Arrays
   // lookup - O(1)
   // insert - O(n)
   // delete - O(n)
@@ -73,7 +75,8 @@ const newArray = new MyArray();
 newArray.push('hi');
 newArray.push('!');
 newArray.pop();
-console.log(newArray);+
+console.log(newArray);
++
 
 
 * Hash Tables 
