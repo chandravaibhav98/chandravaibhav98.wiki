@@ -73,7 +73,8 @@ const newArray = new MyArray();
 newArray.push('hi');
 newArray.push('!');
 newArray.pop();
-console.log(newArray);+++
+console.log(newArray);
++++
 
 
 
